@@ -5,9 +5,8 @@
 A MySQL-based database management project designed to manage students, instructors, courses, enrollments, reviews, and payments.
 
 ## Technologies Used
-- MySQL
+- MySQL-CLient
 - MySQL Workbench
-- SQL
 
 ## Database Tables
 - Students
